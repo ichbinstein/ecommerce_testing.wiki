@@ -1,4 +1,4 @@
-_You can find functional (5), compatibility (2), GUI (3), E2E test cases for [ATID STORE web app](https://atid.store/) bellow._
+_You can find functional (5), compatibility (2), GUI (3), E2E test cases for [ATID STORE web app](https://atid.store/) and test cycle results bellow._
 ## FUNCTIONAL TESTING:
 ### 1. Catalog's sorting options checking
 Verifying that all sorting options work properly and the results are related to them in every store’s category and page
@@ -68,4 +68,8 @@ Verifying that the product details are accurate and match the product
 ![Снимок экрана 2024-02-03 в 20 59 53](https://github.com/ichbinstein/ecommerce_testing/assets/146869043/e18c1e9d-d109-4ba2-8fe2-98447e352ca6)
 ![Снимок экрана 2024-02-03 в 21 00 12](https://github.com/ichbinstein/ecommerce_testing/assets/146869043/3c81d646-06b6-4fc1-9062-f3309a78b2d0)
 ![Снимок экрана 2024-02-03 в 21 00 36](https://github.com/ichbinstein/ecommerce_testing/assets/146869043/a25087f7-4b6b-4349-aebf-f2deda0c5480)
+
+## TEST CYCLE RESULTS
+![Снимок экрана 2024-02-03 в 21 10 15](https://github.com/ichbinstein/ecommerce_testing/assets/146869043/b226db76-813c-49ff-ad94-38524efc49bb)
+
 
