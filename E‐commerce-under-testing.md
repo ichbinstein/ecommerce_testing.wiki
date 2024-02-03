@@ -40,7 +40,7 @@ https://github.com/ichbinstein/ecommerce_testing/wiki/Checklist-for-e%E2%80%90co
 **5. Test Cases Examples:**
 https://github.com/ichbinstein/ecommerce_testing/wiki/Test-Case-Examples-for-ATID-STORE
 ### 
-**6. Defects Examples:***
+**6. Defects Examples:**
 https://github.com/ichbinstein/ecommerce_testing/wiki/Defects-Examples-for-ATID-STORE
 ###
 **7. Test cases for the automation:**
